@@ -2,8 +2,10 @@
 npm install -g @vue/cli
 
 -> in Repo "reuse" navigieren:
-1. npm install 
-2. npm run serve 
+npm install 
+
+-> zum Öffnen:
+npm run serve 
 
   App running at:
   - Local:   http://localhost:8080/ 
